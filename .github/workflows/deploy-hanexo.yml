@@ -94,7 +94,7 @@ jobs:
           mkdir -p Hanexo
           rsync -a --delete source/dist/ Hanexo/
           touch Hanexo/.nojekyll
-          printf '%s\\n' "$SOURCE_SHA" > .hanexo-source-sha
+          printf '%s\n' "$SOURCE_SHA" > .hanexo-source-sha
 
       - name: Commit and push deployment
         if: steps.changes.outputs.changed == 'true'
