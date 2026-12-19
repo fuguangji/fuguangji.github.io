@@ -3,6 +3,15 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>光風濟月 | 首頁</title>
+<meta name="description" content="光風濟月的個人網站：寫小說，也做一些奇奇怪怪的東西。收錄《稻香方程式》等連載小說、遊戲與程式專案。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="光風濟月">
+<meta property="og:title" content="光風濟月 | 首頁">
+<meta property="og:description" content="寫小說，也做一些奇奇怪怪的東西。這裡收錄故事、作品，以及那些還沒被我分類的想法。">
+<meta property="og:url" content="https://fuguangji.github.io/">
+<meta property="og:image" content="https://fuguangji.github.io/assets/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/logo.png">
 <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="main.css">
 </head>
@@ -10,7 +19,7 @@
 <header id="navbar">
 <div class="nav-brand" onclick="location.href='index.html'"><img src="assets/logo.png" alt="logo"><span>光風濟月</span></div>
 <div class="menu_container"><button id="menu" onclick="toggleMenu()">☰</button><div class="menu-content" id="menuContent">
-<a href="#about-me">關於我</a><a href="./novels/">小說</a><a href="./submit/">投稿</a><a href="./game">程式專案</a><a href="javascript:void(0)" onclick="switchTheme()">切換主題</a>
+<a href="index.html">首頁</a><a href="#about-me">關於我</a><a href="./novels/">小說</a><a href="./submit/">投稿</a><a href="./game">程式專案</a><a href="javascript:void(0)" onclick="switchTheme()">切換主題</a>
 </div></div>
 </header>
 <main class="main-content homepage">
@@ -28,11 +37,11 @@
 <div class="section-card" id="philosophy"><h2>小說理念</h2><p>把不存在的世界，寫成存在過的樣子。</p><p>也把那些壓抑於腦海的故事，重新喚醒。</p></div>
 <div class="section-card" id="projects"><h2>黑歷史？</h2><p>我曾花了許多時間製作《Rust Survival》。</p><p>它也許看起來十分簡陋——但實際上，它就真的很簡陋。</p></div>
 <div class="section-card" id="project_plan"><h2>專案計劃</h2><p>有些想法已經開始，但大部分還停留在腦海裡。</p><a href="/game" target="_blank" style="color:var(--accent)">查看目前正在進行的計劃</a></div>
-<div class="section-card" id="inspiration"><h2>聯絡我</h2><p>如果你發現網站中的問題，或有任何想與我分享的事情，歡迎寄信給我。</p><p style="color:var(--accent);font-family:monospace">fuguangji19@gmail.com</p></div>
+<div class="section-card" id="inspiration"><h2>聯絡我</h2><p>如果你發現網站中的問題，或有任何想與我分享的事情，歡迎寄信給我。</p><p style="font-family:monospace"><a href="mailto:fuguangji19@gmail.com" style="color:var(--accent)">fuguangji19@gmail.com</a></p><p><a href="https://github.com/fuguangji" target="_blank" rel="noopener" style="color:var(--accent)">GitHub：@fuguangji</a></p></div>
 <div class="section-card" id="future"><h2>感謝與未來</h2><p>謝謝每一位曾經讀過我的故事、使用過我的作品的人。</p><p>故事未完，作品仍在增加。</p></div>
 </section>
 </main>
-<div class="footer">© 2026 光風濟月</div>
+<div class="footer">© 2026 光風濟月 ・ <a href="https://github.com/fuguangji" target="_blank" rel="noopener" style="color:var(--accent)">GitHub</a></div>
 <script src="neccessary.js"></script>
 <script>
 (async function loadLatestNovel(){

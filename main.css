@@ -10,6 +10,7 @@
   --text-secondary: #65747d;
 
   --accent: #4d8296;
+  --on-accent: #ffffff;
 
   --light-accent: #76afc2;
 
@@ -30,6 +31,7 @@ html[data-theme="midnight-lamp"] {
   --text-secondary: #9da3ae;
 
   --accent: #c9a96e;
+  --on-accent: #241a08;
 
   --light-accent: #e3c98a;
 
@@ -50,6 +52,7 @@ html[data-theme="ice-fog"] {
   --text-secondary: #93a6b5;
 
   --accent: #7eb6d8;
+  --on-accent: #0a1620;
 
   --light-accent: #b9e1f5;
 
@@ -70,6 +73,7 @@ html[data-theme="night-pine"] {
   --text-secondary: #99a49d;
 
   --accent: #72b59a;
+  --on-accent: #0a1a13;
 
   --light-accent: #a5d6be;
 
@@ -90,6 +94,7 @@ html[data-theme="almond-pen"] {
   --text-secondary: #706b61;
 
   --accent: #8a5a44;
+  --on-accent: #ffffff;
 
   --light-accent: #b47a5a;
 
@@ -110,6 +115,7 @@ html[data-theme="fantasy-starry-night"] {
   --text-secondary: #a6a0b3;
 
   --accent: #9b82c4;
+  --on-accent: #17121f;
 
   --light-accent: #c3ade8;
 
@@ -130,6 +136,7 @@ html[data-theme="morning-mist"] {
   --text-secondary: #65747d;
 
   --accent: #4d8296;
+  --on-accent: #ffffff;
 
   --light-accent: #76afc2;
 
@@ -150,6 +157,7 @@ html[data-theme="pine-almond"] {
   --text-secondary: #73796f;
 
   --accent: #55745f;
+  --on-accent: #ffffff;
 
   --light-accent: #78947f;
 
@@ -171,6 +179,7 @@ html[data-theme="pine-almond"] {
     --text-secondary: #93a6b5;
 
     --accent: #7eb6d8;
+  --on-accent: #0a1620;
 
     --light-accent: #b9e1f5;
 
@@ -341,7 +350,8 @@ body {
 button.btn,
 a.btn {
   background-color: var(--accent);
-  color: var(--text);
+  color: var(--on-accent, #ffffff);
+  font-weight: 700;
   border: none;
   padding: 10px 20px;
   border-radius: 6px;
@@ -355,7 +365,7 @@ a.btn {
 
 button.btn:hover,
 a.btn:hover {
-  background-color: var(--light-accent);
+  filter: brightness(1.12);
 }
 .btn-group {
   display: grid;
@@ -393,3 +403,8 @@ a.btn:hover {
 /* 首頁置中與最新篇章 */
 .homepage .card-grid{margin-left:auto;margin-right:auto}
 .homepage-hero .card-grid{margin-left:auto;margin-right:auto}
+
+/* 錨點捲動預留頂欄高度 */
+html {
+  scroll-padding-top: 90px;
+}
